@@ -1,4 +1,4 @@
-# YouTube White to Gray
+# YouTube Gray Filter
 
 YouTube動画のまぶしい白い部分を中心にグレーへ抑える、Tampermonkey用のUserScriptです。  
 SVGフィルター（トーンカーブ）を使い、暗いシーンを潰しすぎずにハイライトのまぶしさだけを軽減します。
@@ -8,7 +8,7 @@ SVGフィルター（トーンカーブ）を使い、暗いシーンを潰し�
 1. ブラウザに [Tampermonkey](https://www.tampermonkey.net/) を導入します。
 2. 下のリンクをクリックし、開いた画面で **「インストール」** を押します。
 
-👉 **[YouTube White to Gray をインストール](https://raw.githubusercontent.com/rakou1986/youtube-white-to-gray/main/youtube-white-to-gray.user.js)**
+👉 **[YouTube White to Gray をインストール](https://raw.githubusercontent.com/rakou1986/youtube-gray-filter/main/youtube-gray-filter.user.js)**
 
 インストール後、YouTubeのタブを再読み込みすると反映されます。
 
@@ -62,4 +62,3 @@ const THUMBNAIL_BRIGHTNESS = 0.6; // サムネイルの明るさ（0.0〜1.0）
 3. 確認ダイアログが表示されたら削除を確定し、YouTube のタブを再読み込みします。
 
 ※ 一時的に止めたいだけの場合は、削除せずにスイッチを **OFF** にすれば無効化できます。
-

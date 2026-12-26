@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         YouTube Gray Filter
 // @namespace    https://github.com/rakou1986/youtube-gray-filter
+// @author       rakou1986
 // @version      2026-12-25
 // @description  Youtubeのダークモードを台無しにする白くてまぶしい動画を暗くする
 // @license      MIT
