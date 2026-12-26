@@ -22,10 +22,10 @@ const CURVE = '0 0.08 0.17 0.25 0.34 0.42 0.50 0.57 0.61 0.62 0.62';
 
 ---
 
-## v2（YouTube Dark Filter / `youtube-gray-filter-v2.user.js`）
+## YouTube Dark Filter v2 （`youtube-gray-filter-v2.user.js`）
 
 サムネイルと動画を単純に暗くするバージョンです。個人的にこちらのほうが好みです。  
-CSSの `filter: brightness()` を使い、動画本体に加えて通常動画・Shorts・プレイヤー上などのサムネイルもまとめて暗くします。
+CSSの `filter: brightness()` を使い、動画本体に加えて通常動画、Shorts、プレイヤー上などのサムネイルもまとめて暗くします。
 
 ### インストール
 
